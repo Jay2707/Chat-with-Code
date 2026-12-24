@@ -1,5 +1,7 @@
 # Chat with Code using Qwen3-Coder
 
+> **Credit:** the code here (`app.py`, `validation.py` and `notebook.ipynb`) comes from the [chat-with-code tutorial](https://github.com/patchy631/ai-engineering-hub/tree/main/chat-with-code) in patchy631/ai-engineering-hub, used under its MIT license. See [LICENSE](LICENSE).
+
 Enhance your experience with GitHub repositories through a natural language interface. We are developing a Streamlit app that enables users to communicate with code using the Qwen3-Coder model. This app offers a user-friendly interface for querying code and receiving responses, along with the additional advantage of validating those responses using Cleanlab Codex.
 
 We use:
